@@ -1,0 +1,8 @@
+Engine/Content/Renderer/TessellationTable.bin	2026-12-22T19:41:59.842Z
+Engine/Config/StagedBuild_ProjectFirstClass_2.ini	2026-12-22T23:52:35.825Z
+Engine/Binaries/ThirdParty/Vulkan/Android/16kb_page_support.patch	2026-12-22T19:55:44.225Z
+Engine/Binaries/ThirdParty/Vulkan/Android/arm64-v8a/libVkLayer_khronos_validation.so	2026-12-22T19:52:17.867Z
+Engine/Binaries/ThirdParty/Vulkan/Android/armeabi-v7a/libVkLayer_khronos_validation.so	2026-12-22T19:52:17.867Z
+Engine/Binaries/ThirdParty/Vulkan/Android/x86/libVkLayer_khronos_validation.so	2026-12-22T19:52:18.581Z
+Engine/Binaries/ThirdParty/Vulkan/Android/x86_64/libVkLayer_khronos_validation.so	2026-12-22T19:52:18.816Z
+UECommandLine.txt	680E644179C47000633BDE21A63B3A5D

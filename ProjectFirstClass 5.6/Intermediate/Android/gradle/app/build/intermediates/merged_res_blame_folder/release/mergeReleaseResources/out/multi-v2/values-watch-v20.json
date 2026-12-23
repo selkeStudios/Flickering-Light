@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-27:/values-watch-v20/values-watch-v20.xml",
+            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-26:/values-watch-v20/values-watch-v20.xml",
             "map": [
                 {
                     "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\511e7e716dffe2ba499bc65a2933f134\\transformed\\jetified-play-services-auth-20.7.0\\res\\values-watch-v20\\values.xml",

@@ -1073,43 +1073,6 @@
 }
 
 # End of content from C:\Users\selke\.gradle\caches\transforms-4\4c38132d2a8931bb08c79ebaa613a6bf\transformed\appcompat-1.2.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\proguard.txt
-# Keep the AIDL interface
--keep class com.android.vending.billing.** { *; }
--keep class com.google.android.apps.play.billingtestcompanion.aidl.** { *; }
-
--dontwarn javax.annotation.**
--dontwarn org.checkerframework.**
--dontwarn com.google.android.apps.common.proguard.UsedByReflection
-
--keepnames class com.android.billingclient.api.ProxyBillingActivity
--keepnames class com.android.billingclient.api.ProxyBillingActivityV2
-
-# Avoids Proguard warning at build time due to Protobuf use of sun.misc.Unsafe
-# and libcore.io.Memory which are available at runtime.
--dontwarn libcore.io.Memory
--dontwarn sun.misc.Unsafe
-
-
-# For Phenotype
-# An unused P/H transitive dependency: com.google.android.libraries.phenotype.registration.PhenotypeResourceReader is stripped out from all Granular normal deps and "can't find reference..." DepsVersionCompat test warning
-# is suppressed by ProGuard -dontwarn config.
--dontwarn com.google.android.libraries.phenotype.registration.PhenotypeResourceReader
--dontwarn com.google.android.apps.common.proguard.SideEffectFree
-
-# Uses reflection to determine if these classes are present and has a graceful
-# fallback if they aren't. The test failure it fixes appears to be caused by flogger.
--dontwarn dalvik.system.VMStack
--dontwarn com.google.common.flogger.backend.google.GooglePlatform
--dontwarn com.google.common.flogger.backend.system.DefaultPlatform
-# We keep all fields for every generated proto file as the runtime uses
-# reflection over them that ProGuard cannot detect. Without this keep
-# rule, fields may be removed that would cause runtime failures.
--keepclassmembers class * extends com.google.android.gms.internal.play_billing.zzfi {
-  <fields>;
-}
-
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\proguard.txt
 # The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\1ee317667d8ceb0fb8f80dcfcf4a7119\transformed\jetified-play-services-auth-base-18.0.4\proguard.txt
 # We keep all fields for every generated proto file as the runtime uses
 # reflection over them that ProGuard cannot detect. Without this keep
@@ -1134,7 +1097,7 @@
 }
 
 # End of content from C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\proguard.txt
 # b/35135904 Ensure that proguard will not strip the mResultGuardian.
 -keepclassmembers class com.google.android.gms.common.api.internal.BasePendingResult {
   com.google.android.gms.common.api.internal.BasePendingResult$ReleasableResultGuardian mResultGuardian;
@@ -1142,12 +1105,12 @@
 
 
 
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\proguard.txt
+# End of content from C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\proguard.txt
 
 
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\proguard.txt
+# End of content from C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\proguard.txt
 # Needed when building against pre-Marshmallow SDK.
 -dontwarn android.security.NetworkSecurityPolicy
 
@@ -1168,10 +1131,6 @@
 -dontwarn org.checkerframework.**
 -dontwarn com.google.errorprone.annotations.**
 -dontwarn org.jspecify.nullness.NullMarked
-
-# Annotations no longer exist. Suppression prevents ProGuard failures in
-# SDKs which depend on earlier versions of play-services-basement.
--dontwarn com.google.android.gms.common.util.VisibleForTesting
 
 # Proguard flags for consumers of the Google Play services SDK
 # https://developers.google.com/android/guides/setup#add_google_play_services_to_your_project
@@ -1225,7 +1184,7 @@
 
 
 
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\proguard.txt
+# End of content from C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\proguard.txt
 # The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\proguard.txt
 # Copyright (C) 2017 The Android Open Source Project
 #
@@ -1462,19 +1421,6 @@
 -keep public class androidx.versionedparcelable.ParcelImpl
 
 # End of content from C:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\proguard.txt
--dontwarn com.google.auto.value.AutoValue
--dontwarn com.google.auto.value.AutoValue$Builder
-
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\23cd6b841396811302305eb07dd0ea12\transformed\jetified-transport-api-3.0.0\proguard.txt
--dontwarn com.google.auto.value.AutoValue
--dontwarn com.google.auto.value.AutoValue$Builder
-
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\23cd6b841396811302305eb07dd0ea12\transformed\jetified-transport-api-3.0.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\8a9a3366f0eb9e75f0edae6ef7079d9c\transformed\jetified-firebase-encoders-json-18.0.0\proguard.txt
-
-# End of content from C:\Users\selke\.gradle\caches\transforms-4\8a9a3366f0eb9e75f0edae6ef7079d9c\transformed\jetified-firebase-encoders-json-18.0.0\proguard.txt
 # The proguard configuration file for the following section is C:\Users\selke\.gradle\caches\transforms-4\443d25223a2ccd7c1cb96a66056467fa\transformed\rules\lib\META-INF\proguard\androidx-annotations.pro
 -keep,allowobfuscation @interface androidx.annotation.Keep
 -keep @androidx.annotation.Keep class * {*;}
@@ -1503,8 +1449,6 @@
 -keep class com.SelkeStudios.FlickeringLight.AlarmReceiver { <init>(); }
 -keep class com.SelkeStudios.FlickeringLight.DownloaderActivity { <init>(); }
 -keep class com.SelkeStudios.FlickeringLight.OBBDownloaderService { <init>(); }
--keep class com.android.billingclient.api.ProxyBillingActivity { <init>(); }
--keep class com.android.billingclient.api.ProxyBillingActivityV2 { <init>(); }
 -keep class com.epicgames.unreal.CellularReceiver { <init>(); }
 -keep class com.epicgames.unreal.GameActivity { <init>(); }
 -keep class com.epicgames.unreal.GameApplication { <init>(); }
@@ -1526,9 +1470,6 @@
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService5 { <init>(); }
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService6 { <init>(); }
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService7 { <init>(); }
--keep class com.google.android.datatransport.runtime.backends.TransportBackendDiscovery { <init>(); }
--keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver { <init>(); }
--keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService { <init>(); }
 -keep class com.google.android.gms.auth.api.signin.RevocationBoundService { <init>(); }
 -keep class com.google.android.gms.auth.api.signin.internal.SignInHubActivity { <init>(); }
 -keep class com.google.android.gms.common.api.GoogleApiActivity { <init>(); }

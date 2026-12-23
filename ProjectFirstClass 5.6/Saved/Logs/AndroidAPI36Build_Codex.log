@@ -1,0 +1,33 @@
+Running AutomationTool...
+Using bundled DotNet SDK version: 8.0.300 win-x64
+Starting AutomationTool...
+Parsing command line: BuildCookRun -project="C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\ProjectFirstClass_2.uproject" -noP4 -platform=Android -clientconfig=Development -cookflavor=ASTC -build -cook -stage -pak -package -archive -archivedirectory="C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\Saved\AndroidAPI36Build_Codex_20261222" -unattended -utf8output
+Initializing script modules...
+Total script module initialization time: 0.17 s.
+Using C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Setting up ProjectParams for C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\ProjectFirstClass_2.uproject
+********** BUILD COMMAND STARTED **********
+Running: C:\Users\selke\Epic Games\UE_5.6\Engine\Binaries\ThirdParty\DotNet\8.0.300\win-x64\dotnet.exe "C:\Users\selke\Epic Games\UE_5.6\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -Target="ProjectFirstClass_2Editor Win64 Development -Project=\"C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\ProjectFirstClass_2.uproject\" -Manifest=\"C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\Intermediate\Build\Manifest-1-ProjectFirstClass_2Editor-Win64-Development.xml\"" -Target="ProjectFirstClass_2 Android Development -Project=\"C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\ProjectFirstClass_2.uproject\" -Manifest=\"C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\Intermediate\Build\Manifest-2-ProjectFirstClass_2-Android-Development.xml\"  -remoteini=\"C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\"  -skipdeploy " -log="C:\Users\selke\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Users+selke+Epic+Games+UE_5.6\UBA-ProjectFirstClass_2Editor-Win64-Development.txt"
+Log file: C:\Users\selke\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Users+selke+Epic+Games+UE_5.6\UBA-ProjectFirstClass_2Editor-Win64-Development.txt
+Using 'git status' to determine working set for adaptive non-unity build (C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light).
+Creating makefile for ProjectFirstClass_2Editor (no existing makefile)
+Available x64 toolchains (1):
+ * C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207
+    (Family=14.44.35207, FamilyRank=1, Version=14.44.35230, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)
+Visual Studio 2022 compiler version 14.44.35230 is not a preferred version. Please use the latest preferred version 14.38.33130
+Parsing headers for ProjectFirstClass_2Editor
+  Running Internal UnrealHeaderTool "C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\ProjectFirstClass_2.uproject" "C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\Intermediate\Build\Win64\ProjectFirstClass_2Editor\Development\ProjectFirstClass_2Editor.uhtmanifest" -WarningsAsErrors -installed
+Total of 0 written
+Reflection code generated for ProjectFirstClass_2Editor in 1.2831419 seconds
+Writing manifest to C:\Users\selke\OneDrive\Documents\GitHub\Flickering-Light\ProjectFirstClass 5.6\Intermediate\Build\Manifest-1-ProjectFirstClass_2Editor-Win64-Development.xml
+Creating makefile for ProjectFirstClass_2 (no existing makefile)
+Platform Android is not a valid platform to build. Check that the SDK is installed properly and that you have the necessary platform support files (DataDrivenPlatformInfo.ini, SDK.json, etc).
+
+Result: Failed (OtherCompilationError)
+Total execution time: 9.19 seconds
+Took 9.27s to run dotnet.exe, ExitCode=6
+UnrealBuildTool failed. See log for more details. (C:\Users\selke\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Users+selke+Epic+Games+UE_5.6\UBA-ProjectFirstClass_2Editor-Win64-Development.txt)
+AutomationTool executed for 0h 0m 11s
+AutomationTool exiting with ExitCode=6 (6)
+BUILD FAILED

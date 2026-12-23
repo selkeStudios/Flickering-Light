@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ProjectFirstClass_2.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"ProjectFirstClass_2.cpp.obj"
+		]
+	}
+}

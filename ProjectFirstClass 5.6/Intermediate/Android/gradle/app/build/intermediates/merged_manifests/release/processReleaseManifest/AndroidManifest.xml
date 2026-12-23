@@ -3,12 +3,12 @@
     xmlns:dist="http://schemas.android.com/apk/distribution"
     package="com.SelkeStudios.FlickeringLight"
     android:installLocation="internalOnly"
-    android:versionCode="15"
+    android:versionCode="22"
     android:versionName="1.0" >
 
     <uses-sdk
-        android:minSdkVersion="35"
-        android:targetSdkVersion="35" />
+        android:minSdkVersion="26"
+        android:targetSdkVersion="36" />
 
     <queries>
         <intent>
@@ -28,13 +28,6 @@
 
         <package android:name="com.google.android.gms" />
         <package android:name="com.android.vending" />
-
-        <intent>
-            <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
-        </intent>
-        <intent>
-            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
-        </intent>
     </queries>
     <!-- Requirements -->
     <uses-feature
@@ -48,7 +41,6 @@
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.VIBRATE" />
-    <uses-permission android:name="com.android.vending.BILLING" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
     <!-- Supported texture compression formats (cooked) -->
@@ -264,20 +256,7 @@
         <meta-data
             android:name="com.google.android.gms.games.version"
             android:value="@string/play_games_sdk_version" />
-        <meta-data
-            android:name="com.google.android.play.billingclient.version"
-            android:value="8.0.0" />
 
-        <activity
-            android:name="com.android.billingclient.api.ProxyBillingActivity"
-            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
-            android:exported="false"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-        <activity
-            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
-            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
-            android:exported="false"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
         <activity
             android:name="com.google.android.gms.common.api.GoogleApiActivity"
             android:exported="false"
@@ -314,23 +293,6 @@
                 <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
             </intent-filter>
         </receiver>
-
-        <service
-            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
-            android:exported="false" >
-            <meta-data
-                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
-                android:value="cct" />
-        </service>
-        <service
-            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
-            android:exported="false"
-            android:permission="android.permission.BIND_JOB_SERVICE" >
-        </service>
-
-        <receiver
-            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
-            android:exported="false" />
     </application>
 
 </manifest>

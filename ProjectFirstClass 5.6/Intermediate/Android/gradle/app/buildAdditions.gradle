@@ -14,7 +14,7 @@ android {
 	}
 	signingConfigs {
 		release {
-			storeFile file('C:/Users/selke/OneDrive/Documents/Unreal Projects/ProjectFirstClass 5.3 5.4 5.6/Intermediate/Android/arm64/FL.keystore')
+			storeFile file('C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Android/arm64/FL.keystore')
 			storePassword 'KidElectric!1'
 			keyAlias 'FLKey'
 			keyPassword 'KidElectric!1'

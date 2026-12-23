@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-27:/values-ka/values-ka.xml",
+            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-26:/values-ka/values-ka.xml",
             "map": [
                 {
                     "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\682f385c3b103b8b0b74838af49c1f73\\transformed\\core-1.15.0\\res\\values-ka\\values-ka.xml",
@@ -21,24 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\91cd8d2529f1a7c8483f6a2e09a83ef1\\transformed\\jetified-play-services-base-18.5.0\\res\\values-ka\\values.xml",
-                    "from": {
-                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
-                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
-                        "startOffsets": "193,294,439,563,669,819,949,1067,1171,1340,1444,1595,1719,1876,2011,2073,2130",
-                        "endColumns": "100,144,123,105,149,129,117,103,168,103,150,123,156,134,61,56,71",
-                        "endOffsets": "293,438,562,668,818,948,1066,1170,1339,1443,1594,1718,1875,2010,2072,2129,2201"
-                    },
-                    "to": {
-                        "startLines": "36,37,38,39,40,41,42,43,45,46,47,48,49,50,51,52,53",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "3532,3637,3786,3914,4024,4178,4312,4434,4685,4858,4966,5121,5249,5410,5549,5615,5676",
-                        "endColumns": "104,148,127,109,153,133,121,107,172,107,154,127,160,138,65,60,75",
-                        "endOffsets": "3632,3781,3909,4019,4173,4307,4429,4537,4853,4961,5116,5244,5405,5544,5610,5671,5747"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\fb44d347ef43c4c01db61438f21a65c2\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-ka\\values.xml",
+                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\c79302ca6f41a26b9ede54868018b1a1\\transformed\\jetified-play-services-basement-18.2.0\\res\\values-ka\\values.xml",
                     "from": {
                         "startLines": "4",
                         "startColumns": "0",
@@ -52,6 +35,23 @@
                         "startOffsets": "4542",
                         "endColumns": "142",
                         "endOffsets": "4680"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\b8a4902e88d2779484f113f59251d574\\transformed\\jetified-play-services-base-18.0.1\\res\\values-ka\\values.xml",
+                    "from": {
+                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+                        "startOffsets": "193,294,439,563,669,819,949,1067,1171,1340,1444,1595,1719,1876,2011,2073,2130",
+                        "endColumns": "100,144,123,105,149,129,117,103,168,103,150,123,156,134,61,56,71",
+                        "endOffsets": "293,438,562,668,818,948,1066,1170,1339,1443,1594,1718,1875,2010,2072,2129,2201"
+                    },
+                    "to": {
+                        "startLines": "36,37,38,39,40,41,42,43,45,46,47,48,49,50,51,52,53",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "3532,3637,3786,3914,4024,4178,4312,4434,4685,4858,4966,5121,5249,5410,5549,5615,5676",
+                        "endColumns": "104,148,127,109,153,133,121,107,172,107,154,127,160,138,65,60,75",
+                        "endOffsets": "3632,3781,3909,4019,4173,4307,4429,4537,4853,4961,5116,5244,5405,5544,5610,5671,5747"
                     }
                 },
                 {

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-27:/values-en-rAU/values-en-rAU.xml",
+            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-26:/values-en-rAU/values-en-rAU.xml",
             "map": [
                 {
                     "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\4c38132d2a8931bb08c79ebaa613a6bf\\transformed\\appcompat-1.2.0\\res\\values-en-rAU\\values-en-rAU.xml",

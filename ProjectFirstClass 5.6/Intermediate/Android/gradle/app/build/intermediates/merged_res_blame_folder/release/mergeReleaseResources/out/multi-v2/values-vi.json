@@ -1,25 +1,8 @@
 {
     "logs": [
         {
-            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-27:/values-vi/values-vi.xml",
+            "outputFile": "com.SelkeStudios.FlickeringLight.app-mergeReleaseResources-26:/values-vi/values-vi.xml",
             "map": [
-                {
-                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\fb44d347ef43c4c01db61438f21a65c2\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-vi\\values.xml",
-                    "from": {
-                        "startLines": "4",
-                        "startColumns": "0",
-                        "startOffsets": "195",
-                        "endColumns": "123",
-                        "endOffsets": "318"
-                    },
-                    "to": {
-                        "startLines": "44",
-                        "startColumns": "4",
-                        "startOffsets": "4544",
-                        "endColumns": "127",
-                        "endOffsets": "4667"
-                    }
-                },
                 {
                     "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\682f385c3b103b8b0b74838af49c1f73\\transformed\\core-1.15.0\\res\\values-vi\\values-vi.xml",
                     "from": {
@@ -38,7 +21,24 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\91cd8d2529f1a7c8483f6a2e09a83ef1\\transformed\\jetified-play-services-base-18.5.0\\res\\values-vi\\values.xml",
+                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\c79302ca6f41a26b9ede54868018b1a1\\transformed\\jetified-play-services-basement-18.2.0\\res\\values-vi\\values.xml",
+                    "from": {
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "123",
+                        "endOffsets": "318"
+                    },
+                    "to": {
+                        "startLines": "44",
+                        "startColumns": "4",
+                        "startOffsets": "4544",
+                        "endColumns": "127",
+                        "endOffsets": "4667"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\selke\\.gradle\\caches\\transforms-4\\b8a4902e88d2779484f113f59251d574\\transformed\\jetified-play-services-base-18.0.1\\res\\values-vi\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",

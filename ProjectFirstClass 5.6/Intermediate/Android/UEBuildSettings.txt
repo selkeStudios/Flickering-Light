@@ -1,18 +1,18 @@
-NDKROOT=C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724
+NDKROOT=C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358
 ANDROID_HOME=C:/Users/selke/AppData/Local/Android/Sdk
 JAVA_HOME=C:/Program Files/Android/Android Studio/jbr
-NDKVersion=android-35
-SDKVersion=android-35
+NDKVersion=android-26
+SDKVersion=android-36
 bForDistribution=True
 bMakeSeparateApks=True
 bPackageDataInsideApk=True
 bDisableVerifyOBBOnStartUp=False
 bUseExternalFilesDir=True
 UPLHashCode=2f9a3586ee94a7f44aeb5aabd86c8dc6
-TemplatesHashCode=9b1cee82863c24dab9aae14b4936e91f
+TemplatesHashCode=c7ba3bce068f310a3262a5053c206db5
 bDontBundleLibrariesInAPK=False
 bUsesZenStreaming=False
-BuildToolsOverride=
+BuildToolsOverride=36.0.0
 bEnableGooglePlaySupport=True
 bSupportAdMob=False
 bBuildForArm64=True
@@ -31,14 +31,14 @@ Orientation=SensorPortrait
 InstallLocation=InternalOnly
 DepthBufferPreference=Default
 PackageName=com.SelkeStudios.FlickeringLight
-StoreVersion=15
+StoreVersion=22
 StoreVersionOffsetArmV7=0
 StoreVersionOffsetArm64=0
 StoreVersionOffsetX86=0
 StoreVersionOffsetX8664=0
 VersionDisplayName=1.0
 MinSDKVersion=26
-TargetSDKVersion=35
+TargetSDKVersion=36
 bEnableLint=False
 bShowLaunchImage=False
 bValidateTextureFormats=True
@@ -60,7 +60,7 @@ bUseDisplayCutout=False
 bEnableSnapshots=False
 bRestoreNotificationsOnReboot=False
 bEnableBundle=True
-bEnableUniversalAPK=True
+bEnableUniversalAPK=False
 bBundleABISplit=True
 bBundleLanguageSplit=True
 bBundleDensitySplit=True
@@ -142,7 +142,7 @@ MaliGraphicsDebuggerPath=(Path="")
 bEnableMaliPerfCounters=False
 bStreamLandscapeMeshLODs=False
 SDKPath=(Path="C:/Users/selke/AppData/Local/Android/Sdk")
-NDKPath=(Path="C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724")
+NDKPath=(Path="C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358")
 JavaPath=(Path="C:/Program Files/Android/Android Studio/jbr")
 Arch=arm64
 GameDefaultMap=/Game/FlickerBPs/Maps/Selke_Intro.Selke_Intro

@@ -318,7 +318,6 @@
 /game/flickerbps/final_flicker_animations2_skeleton
 /game/flickerbps/maps/selke_intro
 /game/flickerbps/maps/thirdpersonexamplemap
-/game/flickerbps/maps/thirdpersonexamplemap_builtdata
 /game/fullimprovedlogo
 /game/geometry/aircoin-get
 /game/geometry/aircoin-get_glittereffect_0

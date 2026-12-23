@@ -129,8 +129,8 @@
 -I"Runtime/TypedElementFramework/Public"
 -I"../Intermediate/Build/Android/UnrealGame/Inc/TypedElementRuntime/UHT"
 -I"Runtime/TypedElementRuntime/Public"
--isystem"C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724/sources/android/native_app_glue"
--isystem"C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724/sources/android/cpufeatures"
+-isystem"C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358/sources/android/native_app_glue"
+-isystem"C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358/sources/android/cpufeatures"
 -isystem"ThirdParty/GuidelinesSupportLibrary/GSL-1144/include"
 -isystem"ThirdParty/AtomicQueue"
 -isystem"ThirdParty/RapidJSON/1.1.0"
@@ -140,7 +140,7 @@
 -Wdelete-non-virtual-dtor
 -Wenum-conversion
 -Wbitfield-enum-conversion
--Wno-shadow
+-Wshadow
 -Wno-dllexport-explicit-instantiation-decl
 -Wno-unused-value
 -Wunused-result
@@ -158,9 +158,11 @@
 -Wno-invalid-offsetof
 -Wno-inconsistent-missing-override
 -Wno-gnu-string-literal-operator-template
--Wno-nan-infinity-disabled
+-Wno-missing-template-arg-list-after-template-kw
+-Wno-cast-function-type-mismatch
 -Wdeprecated-declarations
 -Wno-error=deprecated-declarations
+-Wno-extra-qualification
 -Wno-invalid-unevaluated-string
 -Wno-deprecated-copy
 -Wno-bitwise-instead-of-logical
@@ -174,8 +176,10 @@
 -Wno-implicit-float-conversion
 -Wno-implicit-int-conversion
 -Wno-c++11-narrowing
+-Wno-nan-infinity-disabled
 -Wno-date-time
 -Wno-deprecated-copy-with-user-provided-copy
+-Wno-shorten-64-to-32
 -fdiagnostics-absolute-paths
 -fdiagnostics-color
 -fdiagnostics-format=msvc
@@ -191,9 +195,9 @@
 -O3
 -fdebug-types-section
 -fsigned-char
---gcc-toolchain="C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/windows-x86_64"
---sysroot="C:/Users/selke/AppData/Local/Android/Sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
- --target=aarch64-none-linux-android35 -DANDROID=1
+--gcc-toolchain="C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64"
+--sysroot="C:/Users/selke/AppData/Local/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+ --target=aarch64-none-linux-android26 -DANDROID=1
 -D__arm64__
 -DPLATFORM_ANDROID_ARM64=1
 -march=armv8-a
@@ -214,14 +218,14 @@
 -fno-short-enums
 -fforce-emit-vtables
 -D_FORTIFY_SOURCE=2
--DPLATFORM_USED_NDK_VERSION_INTEGER=35
+-DPLATFORM_USED_NDK_VERSION_INTEGER=26
 -DPLATFORM_64BITS=1
--include-pch "C:/Users/selke/OneDrive/Documents/Unreal Projects/ProjectFirstClass 5.3 5.4 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Slate/SharedPCH.Slate.Cpp20.h.gch"
+-include-pch "C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Slate/SharedPCH.Slate.Cpp20.h.gch"
 -x c++-header
 -fpch-instantiate-templates
 -std=c++20
 -Xclang -fno-pch-timestamp
 -fpch-validate-input-files-content
-"C:/Users/selke/OneDrive/Documents/Unreal Projects/ProjectFirstClass 5.3 5.4 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h"
--MD -MF"C:/Users/selke/OneDrive/Documents/Unreal Projects/ProjectFirstClass 5.3 5.4 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h.d"
--o "C:/Users/selke/OneDrive/Documents/Unreal Projects/ProjectFirstClass 5.3 5.4 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h.gch"
+"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h"
+-MD -MF"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h.d"
+-o "C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Android/a/ProjectFirstClass_2/Shipping/Engine/SharedPCH.Engine.Cpp20.h.gch"

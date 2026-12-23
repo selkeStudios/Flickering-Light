@@ -213,10 +213,6 @@ dependencies {
 	implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
 	annotationProcessor 'androidx.lifecycle:lifecycle-compiler:2.6.1'
 
-	def billingVersion = "8.0.0"
-  	implementation "com.android.billingclient:billing:$billingVersion"
-
-
 	// resolve https://youtrack.jetbrains.com/issue/KT-55297/kotlin-stdlib-should-declare-constraints-on-kotlin-stdlib-jdk8-and-kotlin-stdlib-jdk7
 	// constraint kotlin stdlib to >=1.8.0
 	constraints {

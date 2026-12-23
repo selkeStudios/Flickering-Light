@@ -1,6 +1,10 @@
 /*
  * This file is auto-generated.  DO NOT MODIFY.
- * Using: C:\Users\selke\AppData\Local\Android\Sdk\build-tools\35.0.0\aidl.exe -pC:\Users\selke\AppData\Local\Android\Sdk\platforms\android-35\framework.aidl -oZ:\app\build\generated\aidl_source_output_dir\release\out -IZ:\app\src\main\java -IZ:\app\src\release\aidl -IC:\Users\selke\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\aidl -IC:\Users\selke\.gradle\caches\transforms-4\682f385c3b103b8b0b74838af49c1f73\transformed\core-1.15.0\aidl -IC:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\aidl -dC:\Users\selke\AppData\Local\Temp\aidl1548692447740129023.d Z:\app\src\main\java\com\android\vending\licensing\ILicenseResultListener.aidl
+ * Using: C:\\Users\\selke\\AppData\\Local\\Android\\Sdk\\build-tools\\36.0.0\\aidl.exe -pC:\\Users\\selke\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\framework.aidl -oZ:\\app\\build\\generated\\aidl_source_output_dir\\release\\out -IZ:\\app\\src\\main\\java -IZ:\\app\\src\\release\\aidl -IC:\\Users\\selke\\.gradle\\caches\\transforms-4\\6946d04df8bcbedac369f03292339ce1\\transformed\\media-1.0.0\\aidl -IC:\\Users\\selke\\.gradle\\caches\\transforms-4\\682f385c3b103b8b0b74838af49c1f73\\transformed\\core-1.15.0\\aidl -IC:\\Users\\selke\\.gradle\\caches\\transforms-4\\8283203b80fa64dcee6eceaa080698e2\\transformed\\versionedparcelable-1.1.1\\aidl -dC:\\Users\\selke\\AppData\\Local\\Temp\\aidl12623685304967277185.d Z:\\app\\src\\main\\java\\com\\android\\vending\\licensing\\ILicenseResultListener.aidl
+ *
+ * DO NOT CHECK THIS FILE INTO A CODE TREE (e.g. git, etc..).
+ * ALWAYS GENERATE THIS FILE FROM UPDATED AIDL COMPILER
+ * AS A BUILD INTERMEDIATE ONLY. THIS IS NOT SOURCE CODE.
  */
 package com.android.vending.licensing;
 public interface ILicenseResultListener extends android.os.IInterface
@@ -19,7 +23,7 @@ public interface ILicenseResultListener extends android.os.IInterface
   /** Local-side IPC implementation stub class. */
   public static abstract class Stub extends android.os.Binder implements com.android.vending.licensing.ILicenseResultListener
   {
-    /** Construct the stub at attach it to the interface. */
+    /** Construct the stub and attach it to the interface. */
     @SuppressWarnings("this-escape")
     public Stub()
     {

@@ -1,0 +1,16 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\selke\\onedrive\\documents\\github\\flickering-light\\projectfirstclass 5.6\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\projectfirstclass_2\\module.projectfirstclass_2.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\selke\\onedrive\\documents\\github\\flickering-light\\projectfirstclass 5.6\\intermediate\\build\\win64\\x64\\projectfirstclass_2editor\\development\\core\\sharedpch.core.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\selke\\onedrive\\documents\\github\\flickering-light\\projectfirstclass 5.6\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\projectfirstclass_2\\definitions.projectfirstclass_2.h",
+            "c:\\users\\selke\\onedrive\\documents\\github\\flickering-light\\projectfirstclass 5.6\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\projectfirstclass_2\\permoduleinline.gen.cpp",
+            "c:\\users\\selke\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl",
+            "c:\\users\\selke\\onedrive\\documents\\github\\flickering-light\\projectfirstclass 5.6\\intermediate\\source\\projectfirstclass_2.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

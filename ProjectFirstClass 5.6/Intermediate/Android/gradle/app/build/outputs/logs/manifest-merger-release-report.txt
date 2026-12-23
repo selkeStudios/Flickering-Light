@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from Z:\app\src\main\AndroidManifest.xml:1:1-88:12
-INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-88:12
-INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-88:12
-INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-88:12
+ADDED from Z:\app\src\main\AndroidManifest.xml:1:1-87:12
+INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-87:12
+INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-87:12
+INJECTED from Z:\app\src\main\AndroidManifest.xml:1:1-87:12
 MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\selke\.gradle\caches\transforms-4\511e7e716dffe2ba499bc65a2933f134\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
 MERGED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:2:1-29:12
 MERGED from [:downloader_library] Z:\downloader_library\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-9:12
@@ -11,24 +11,20 @@ MERGED from [:permission_library] Z:\permission_library\build\intermediates\merg
 MERGED from [androidx.legacy:legacy-support-v13:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\f7acde37c4bbf235556292596f2e68e1\transformed\legacy-support-v13-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\4c38132d2a8931bb08c79ebaa613a6bf\transformed\appcompat-1.2.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\8b98e3d029fba7900c23a6e6e362dca9\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:2:1-38:12
 MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\318ddaa1f2b4465eb69c325ce703087a\transformed\jetified-play-services-auth-api-phone-18.0.1\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\selke\.gradle\caches\transforms-4\1ee317667d8ceb0fb8f80dcfcf4a7119\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\selke\.gradle\caches\transforms-4\3423a6d10d411f611215bfc4dc5e10b5\transformed\jetified-play-services-fido-20.0.1\AndroidManifest.xml:2:1-10:12
 MERGED from [com.google.android.gms:play-services-drive:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\242e5905e2e4d272615dc0e1b91c44c5\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:2:1-9:12
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
-MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\74036eda4e347740aba9414c81d79d7c\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.fragment:fragment:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\f8408de04c341dfc0c9b902e00e92b9a\transformed\fragment-1.2.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\a1090296b6e068ccc5e3c742845641d6\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\d7e00faa91751a1e8bb5d17313bc3867\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.loader:loader:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\7da6015f2e315352778965a01ea370c5\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\37869dac5a836503ea2cdf4443ab249e\transformed\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\d914960b471e827ce4b0100a79d3a249\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity:1.2.3] C:\Users\selke\.gradle\caches\transforms-4\7027901183bf997e558473db4b1f70e7\transformed\jetified-activity-1.2.3\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.media:media:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\6cb4f1a4e2d7a49d63eacf3263be1b6d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\ed554cf0b5c4e377b6d739ff2bd04a2c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
@@ -36,6 +32,7 @@ MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\selke\.gradle\caches\t
 MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\72e6e035001d51bdaa3dac7c2c09a4c3\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\7077e5f64a6c450f59d84af2729896f7\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1a52f6c07cba32f7511408fc5dfbe681\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\a101f479d19a4e2ac10b1ea291649847\transformed\jetified-activity-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\aded7b2074c8dda457c8bc44fb73378c\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\48e6db23ba0d7e918ef09a8792b61736\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\selke\.gradle\caches\transforms-4\3ba994a04d275e1d5e4cca25eff7ee7a\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
@@ -54,11 +51,7 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\selke\.gradle\cach
 MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\c3cf91530f8d3f575bda2e24458352ba\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:15:1-37:12
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:15:1-41:12
-MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\selke\.gradle\caches\transforms-4\23cd6b841396811302305eb07dd0ea12\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:15:1-22:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
-MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\selke\.gradle\caches\transforms-4\8a9a3366f0eb9e75f0edae6ef7079d9c\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:15:1-23:12
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\9355af2da181140a0a373d93b30b8786\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.print:print:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\0790d1fa59dc4d92dda0fdfb4cddc757\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
@@ -83,8 +76,6 @@ queries
 ADDED from Z:\app\src\main\AndroidManifest.xml:2:3-13:13
 MERGED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:7:5-10:15
 MERGED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:7:5-10:15
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:12:5-19:15
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:12:5-19:15
 intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:http
 ADDED from Z:\app\src\main\AndroidManifest.xml:3:5-7:14
 action#android.intent.action.VIEW
@@ -110,22 +101,16 @@ MERGED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selk
 MERGED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:12:5-27:19
 MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\8b98e3d029fba7900c23a6e6e362dca9\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\8b98e3d029fba7900c23a6e6e362dca9\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:24:5-25:19
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:21:5-36:19
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:21:5-36:19
 MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\selke\.gradle\caches\transforms-4\3423a6d10d411f611215bfc4dc5e10b5\transformed\jetified-play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
 MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\selke\.gradle\caches\transforms-4\3423a6d10d411f611215bfc4dc5e10b5\transformed\jetified-play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
 MERGED from [com.google.android.gms:play-services-drive:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.gms:play-services-drive:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\242e5905e2e4d272615dc0e1b91c44c5\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\242e5905e2e4d272615dc0e1b91c44c5\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
-MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
-MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
-MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\74036eda4e347740aba9414c81d79d7c\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\74036eda4e347740aba9414c81d79d7c\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\selke\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\selke\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.core:core:1.15.0] C:\Users\selke\.gradle\caches\transforms-4\682f385c3b103b8b0b74838af49c1f73\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
@@ -136,10 +121,6 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\selke\.gradle\cach
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\selke\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:27:5-35:19
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:27:5-35:19
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:25:5-39:19
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:25:5-39:19
 	android:maxAspectRatio
 		ADDED from Z:\app\src\main\AndroidManifest.xml:15:272-301
 	android:extractNativeLibs
@@ -338,8 +319,8 @@ ADDED from Z:\app\src\main\AndroidManifest.xml:45:5-100
 		ADDED from Z:\app\src\main\AndroidManifest.xml:45:16-66
 meta-data#com.google.android.gms.version
 ADDED from Z:\app\src\main\AndroidManifest.xml:46:5-118
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
 	android:value
 		ADDED from Z:\app\src\main\AndroidManifest.xml:46:62-115
 	android:name
@@ -488,16 +469,10 @@ ADDED from Z:\app\src\main\AndroidManifest.xml:75:3-76
 		ADDED from Z:\app\src\main\AndroidManifest.xml:75:50-73
 uses-permission#android.permission.INTERNET
 ADDED from Z:\app\src\main\AndroidManifest.xml:76:3-65
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:25:5-67
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:25:5-67
 	android:name
 		ADDED from Z:\app\src\main\AndroidManifest.xml:76:20-62
 uses-permission#android.permission.ACCESS_NETWORK_STATE
 ADDED from Z:\app\src\main\AndroidManifest.xml:77:3-77
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:24:5-79
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:24:5-79
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:22:5-79
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:22:5-79
 	android:name
 		ADDED from Z:\app\src\main\AndroidManifest.xml:77:20-74
 uses-permission#android.permission.WAKE_LOCK
@@ -520,24 +495,18 @@ uses-permission#android.permission.VIBRATE
 ADDED from Z:\app\src\main\AndroidManifest.xml:82:3-64
 	android:name
 		ADDED from Z:\app\src\main\AndroidManifest.xml:82:20-61
-uses-permission#com.android.vending.BILLING
-ADDED from Z:\app\src\main\AndroidManifest.xml:83:3-65
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:10:5-67
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:10:5-67
-	android:name
-		ADDED from Z:\app\src\main\AndroidManifest.xml:83:20-62
 uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
-ADDED from Z:\app\src\main\AndroidManifest.xml:84:3-79
+ADDED from Z:\app\src\main\AndroidManifest.xml:83:3-79
 	android:name
-		ADDED from Z:\app\src\main\AndroidManifest.xml:84:20-76
+		ADDED from Z:\app\src\main\AndroidManifest.xml:83:20-76
 uses-permission#android.permission.READ_EXTERNAL_STORAGE
-ADDED from Z:\app\src\main\AndroidManifest.xml:85:3-78
+ADDED from Z:\app\src\main\AndroidManifest.xml:84:3-78
 	android:name
-		ADDED from Z:\app\src\main\AndroidManifest.xml:85:20-75
+		ADDED from Z:\app\src\main\AndroidManifest.xml:84:20-75
 supports-gl-texture#GL_KHR_texture_compression_astc_ldr
-ADDED from Z:\app\src\main\AndroidManifest.xml:87:3-77
+ADDED from Z:\app\src\main\AndroidManifest.xml:86:3-77
 	android:name
-		ADDED from Z:\app\src\main\AndroidManifest.xml:87:24-74
+		ADDED from Z:\app\src\main\AndroidManifest.xml:86:24-74
 uses-sdk
 INJECTED from Z:\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from Z:\app\src\main\AndroidManifest.xml
@@ -556,10 +525,6 @@ MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\selke\.gradle\caches\t
 MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\4c38132d2a8931bb08c79ebaa613a6bf\transformed\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\8b98e3d029fba7900c23a6e6e362dca9\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.lifecycle:lifecycle-extensions:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\8b98e3d029fba7900c23a6e6e362dca9\transformed\lifecycle-extensions-2.2.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:6:5-8:41
-MERGED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:6:5-8:41
 MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\318ddaa1f2b4465eb69c325ce703087a\transformed\jetified-play-services-auth-api-phone-18.0.1\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\318ddaa1f2b4465eb69c325ce703087a\transformed\jetified-play-services-auth-api-phone-18.0.1\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\selke\.gradle\caches\transforms-4\1ee317667d8ceb0fb8f80dcfcf4a7119\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
@@ -568,16 +533,14 @@ MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\selke\.g
 MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\selke\.gradle\caches\transforms-4\3423a6d10d411f611215bfc4dc5e10b5\transformed\jetified-play-services-fido-20.0.1\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-drive:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.gms:play-services-drive:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\774b3794f1cd10c14304934fc899ab32\transformed\jetified-play-services-drive-17.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\242e5905e2e4d272615dc0e1b91c44c5\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-location:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\242e5905e2e4d272615dc0e1b91c44c5\transformed\jetified-play-services-location-19.0.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\ea8a7a2ad36c0f02955ee776c97c3598\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\74036eda4e347740aba9414c81d79d7c\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] C:\Users\selke\.gradle\caches\transforms-4\74036eda4e347740aba9414c81d79d7c\transformed\jetified-play-services-places-placereport-17.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\selke\.gradle\caches\transforms-4\fb44d347ef43c4c01db61438f21a65c2\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\ed8ffc89cc4aecf6530bfe5781ae78ef\transformed\jetified-play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\selke\.gradle\caches\transforms-4\c79302ca6f41a26b9ede54868018b1a1\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1ad92696f1c060eacf3d9f094c81d94f\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.fragment:fragment:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\f8408de04c341dfc0c9b902e00e92b9a\transformed\fragment-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.fragment:fragment:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\f8408de04c341dfc0c9b902e00e92b9a\transformed\fragment-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\a1090296b6e068ccc5e3c742845641d6\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
@@ -590,8 +553,6 @@ MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\selke\.gradl
 MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\selke\.gradle\caches\transforms-4\37869dac5a836503ea2cdf4443ab249e\transformed\jetified-appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\d914960b471e827ce4b0100a79d3a249\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\d914960b471e827ce4b0100a79d3a249\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.2.3] C:\Users\selke\.gradle\caches\transforms-4\7027901183bf997e558473db4b1f70e7\transformed\jetified-activity-1.2.3\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.activity:activity:1.2.3] C:\Users\selke\.gradle\caches\transforms-4\7027901183bf997e558473db4b1f70e7\transformed\jetified-activity-1.2.3\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.media:media:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.media:media:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\6946d04df8bcbedac369f03292339ce1\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\6cb4f1a4e2d7a49d63eacf3263be1b6d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
@@ -606,6 +567,8 @@ MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\selke\
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\7077e5f64a6c450f59d84af2729896f7\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1a52f6c07cba32f7511408fc5dfbe681\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\1a52f6c07cba32f7511408fc5dfbe681\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\a101f479d19a4e2ac10b1ea291649847\transformed\jetified-activity-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.1.0] C:\Users\selke\.gradle\caches\transforms-4\a101f479d19a4e2ac10b1ea291649847\transformed\jetified-activity-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\aded7b2074c8dda457c8bc44fb73378c\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\aded7b2074c8dda457c8bc44fb73378c\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\48e6db23ba0d7e918ef09a8792b61736\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
@@ -642,16 +605,8 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\se
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\selke\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:18:5-20:41
-MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:18:5-20:41
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:18:5-20:41
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:18:5-20:41
-MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\selke\.gradle\caches\transforms-4\23cd6b841396811302305eb07dd0ea12\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:18:5-20:41
-MERGED from [com.google.android.datatransport:transport-api:3.0.0] C:\Users\selke\.gradle\caches\transforms-4\23cd6b841396811302305eb07dd0ea12\transformed\jetified-transport-api-3.0.0\AndroidManifest.xml:18:5-20:41
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\selke\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\selke\.gradle\caches\transforms-4\8a9a3366f0eb9e75f0edae6ef7079d9c\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
-MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\selke\.gradle\caches\transforms-4\8a9a3366f0eb9e75f0edae6ef7079d9c\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\selke\.gradle\caches\transforms-4\9355af2da181140a0a373d93b30b8786\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
@@ -716,52 +671,14 @@ ADDED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke
 		ADDED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:26:13-59
 	android:name
 		ADDED from [com.google.android.gms:play-services-games-v2:19.0.0] C:\Users\selke\.gradle\caches\transforms-4\ef7023eda582eb51b5e61c9dd1a48c88\transformed\jetified-play-services-games-v2-19.0.0\AndroidManifest.xml:25:13-64
-intent#action:name:com.android.vending.billing.InAppBillingService.BIND
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:13:9-15:18
-action#com.android.vending.billing.InAppBillingService.BIND
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:14:13-91
-	android:name
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:14:21-88
-intent#action:name:com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:16:9-18:18
-action#com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:17:13-116
-	android:name
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:17:21-113
-meta-data#com.google.android.play.billingclient.version
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:22:9-24:37
-	android:value
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:24:13-34
-	android:name
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:23:13-73
-activity#com.android.billingclient.api.ProxyBillingActivity
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:26:9-30:75
-	android:exported
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:29:13-37
-	android:configChanges
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:28:13-96
-	android:theme
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:30:13-72
-	android:name
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:27:13-78
-activity#com.android.billingclient.api.ProxyBillingActivityV2
-ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:31:9-35:75
-	android:exported
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:34:13-37
-	android:configChanges
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:33:13-96
-	android:theme
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:35:13-72
-	android:name
-		ADDED from [com.android.billingclient:billing:8.0.0] C:\Users\selke\.gradle\caches\transforms-4\0513468b54946bb9614f578a4e489de8\transformed\jetified-billing-8.0.0\AndroidManifest.xml:32:13-80
 activity#com.google.android.gms.common.api.GoogleApiActivity
-ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
 	android:exported
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
 	android:theme
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
 	android:name
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\selke\.gradle\caches\transforms-4\91cd8d2529f1a7c8483f6a2e09a83ef1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\selke\.gradle\caches\transforms-4\b8a4902e88d2779484f113f59251d574\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
 provider#androidx.startup.InitializationProvider
 ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\selke\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\selke\.gradle\caches\transforms-4\20ac3495e44d0c45b631040a08fa22ff\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
@@ -844,31 +761,3 @@ action#androidx.profileinstaller.action.BENCHMARK_OPERATION
 ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\selke\.gradle\caches\transforms-4\20ac3495e44d0c45b631040a08fa22ff\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
 	android:name
 		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\selke\.gradle\caches\transforms-4\20ac3495e44d0c45b631040a08fa22ff\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
-service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
-ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:36:9-38:40
-MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:36:9-38:40
-	android:exported
-		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
-	android:name
-		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
-meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
-ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
-	android:value
-		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
-	android:name
-		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\47a5fcea2f7096ee4a704632f8c955b4\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
-service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
-ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
-	android:exported
-		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
-	android:permission
-		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
-	android:name
-		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
-receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
-ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
-	android:exported
-		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
-	android:name
-		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\selke\.gradle\caches\transforms-4\7c317412336df0fd9c79d76f4bd52558\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132

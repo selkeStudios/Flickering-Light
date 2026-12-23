@@ -4,8 +4,6 @@
 -keep class com.SelkeStudios.FlickeringLight.AlarmReceiver { <init>(); }
 -keep class com.SelkeStudios.FlickeringLight.DownloaderActivity { <init>(); }
 -keep class com.SelkeStudios.FlickeringLight.OBBDownloaderService { <init>(); }
--keep class com.android.billingclient.api.ProxyBillingActivity { <init>(); }
--keep class com.android.billingclient.api.ProxyBillingActivityV2 { <init>(); }
 -keep class com.epicgames.unreal.CellularReceiver { <init>(); }
 -keep class com.epicgames.unreal.GameActivity { <init>(); }
 -keep class com.epicgames.unreal.GameApplication { <init>(); }
@@ -27,9 +25,6 @@
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService5 { <init>(); }
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService6 { <init>(); }
 -keep class com.epicgames.unreal.psoservices.VulkanProgramService7 { <init>(); }
--keep class com.google.android.datatransport.runtime.backends.TransportBackendDiscovery { <init>(); }
--keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver { <init>(); }
--keep class com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService { <init>(); }
 -keep class com.google.android.gms.auth.api.signin.RevocationBoundService { <init>(); }
 -keep class com.google.android.gms.auth.api.signin.internal.SignInHubActivity { <init>(); }
 -keep class com.google.android.gms.common.api.GoogleApiActivity { <init>(); }

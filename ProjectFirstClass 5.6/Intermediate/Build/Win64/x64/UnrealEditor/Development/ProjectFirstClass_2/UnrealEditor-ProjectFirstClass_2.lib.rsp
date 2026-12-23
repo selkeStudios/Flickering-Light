@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ProjectFirstClass_2.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Win64/x64/ProjectFirstClass_2Editor/Development/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Win64/x64/UnrealEditor/Development/ProjectFirstClass_2/Module.ProjectFirstClass_2.cpp.obj"
+"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Win64/x64/UnrealEditor/Development/ProjectFirstClass_2/Default.rc2.res"
+/OUT:"C:/Users/selke/OneDrive/Documents/GitHub/Flickering-Light/ProjectFirstClass 5.6/Intermediate/Build/Win64/x64/UnrealEditor/Development/ProjectFirstClass_2/UnrealEditor-ProjectFirstClass_2.lib"
